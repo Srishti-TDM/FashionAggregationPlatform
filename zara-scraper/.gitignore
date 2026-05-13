@@ -1,0 +1,14 @@
+node_modules/
+
+.env
+
+*.db
+
+ollama-visual-cache.json
+ollama-attribute-cache.json
+
+dist/
+coverage/
+
+.DS_Store
+Thumbs.db
