@@ -112,3 +112,7 @@ temp/
 
 # Local config files
 *.local
+
+# Root-level scraper debug files
+debug-*.html
+debug-*.png
