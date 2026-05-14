@@ -1,3 +1,5 @@
+const path = require("path");
+
 const Database = require("better-sqlite3");
 const OpenAI = require("openai");
 
@@ -6,7 +8,8 @@ if (!process.env.OPENAI_API_KEY) {
   process.exit(1);
 }
 
-const db = new Database("zara-products.db");
+const db = new Database(path.join(__dirname, "../../data/products.db"));
+
 const client = new OpenAI({
   apiKey: process.env.OPENAI_API_KEY,
 });

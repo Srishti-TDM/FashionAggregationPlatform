@@ -3,7 +3,7 @@ const Database = require("better-sqlite3");
 
 console.log("RUNNING STRICT LOCAL duplicate finder (NO API)");
 
-const db = new Database(path.join(__dirname, "data", "products.db"));
+const db = new Database(path.join(__dirname, "../../data/products.db"));
 
 const STOPWORDS = new Set([
   "dress", "dresses", "long", "short", "midi", "mini", "maxi",

@@ -9,7 +9,7 @@ if (!process.env.OPENAI_API_KEY) {
 
 console.log("RUNNING API VISUAL duplicate finder");
 
-const db = new Database(path.join(__dirname, "data", "products.db"));
+const db = new Database(path.join(__dirname, "../../data/products.db"));
 const client = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
 
 const STOPWORDS = new Set([
