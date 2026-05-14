@@ -7,7 +7,15 @@
     "start": "tsx src/index.ts",
     "dev": "tsx src/index.ts",
     "build": "tsc",
-    "test": "echo \"No tests yet\""
+    "test": "echo \"No tests yet\"",
+    "scrape:hm": "node scripts/scrapers/hm-scraper.js",
+    "scrape:zara": "node scripts/scrapers/zara-scraper.js",
+    "scrape:mango": "node scripts/scrapers/mango-scraper.js",
+    "import:hm": "node scripts/importers/import-hm-to-sqlite.js",
+    "import:zara": "node scripts/importers/import-zara-to-sqlite.js",
+    "import:mango": "node scripts/importers/import-mango-to-sqlite.js",
+    "check:db": "node scripts/debug/check-db.js",
+    "find:duplicates": "node scripts/ai/find-duplicates.js"
   },
   "keywords": [
     "scraper",
@@ -32,4 +40,6 @@
     "ts-node": "^10.9.0",
     "typescript": "^5.0.0"
   }
+
+  
 }
