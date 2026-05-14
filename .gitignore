@@ -68,7 +68,7 @@ coverage/
 # Generated debug files
 scripts/debug/*.html
 scripts/debug/*.png
-debug/
+/debug/
 *.png
 
 # Database files
@@ -93,3 +93,22 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 **/.vitepress/dist
 **/.vitepress/cache
+
+# macOS system files
+.DS_Store
+
+# Playwright output
+test-results/
+playwright-report/
+blob-report/
+
+# Scraper/generated data backups
+*.sqlite
+*.sqlite3
+
+# Temporary files
+tmp/
+temp/
+
+# Local config files
+*.local
