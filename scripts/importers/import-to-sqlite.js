@@ -2,8 +2,8 @@ const fs = require("fs");
 const path = require("path");
 const Database = require("better-sqlite3");
 
-const JSON_FILE = path.join(__dirname, "zara-products.json");
-const DB_FILE = path.join(__dirname, "zara-products.db");
+const JSON_FILE = path.join(__dirname, "../../data/zara-products.json");
+const DB_FILE = path.join(__dirname, "../../data/products.db");
 
 function loadProducts() {
   if (!fs.existsSync(JSON_FILE)) {

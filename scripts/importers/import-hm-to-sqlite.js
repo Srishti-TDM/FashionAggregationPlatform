@@ -2,10 +2,10 @@ const fs = require("fs");
 const path = require("path");
 const Database = require("better-sqlite3");
 
-const db = new Database(path.join(__dirname, "data", "products.db"));
+const db = new Database(path.join(__dirname, "../../data/products.db"));
 
 const data = JSON.parse(
-  fs.readFileSync(path.join(__dirname, "data", "hm-products.json"), "utf-8")
+  fs.readFileSync(path.join(__dirname, "../../data/hm-products.json"), "utf-8")
 );
 
 console.log(`Loaded ${data.length} H&M products`);
