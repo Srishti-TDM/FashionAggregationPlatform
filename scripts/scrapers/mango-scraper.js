@@ -5,9 +5,8 @@ const { chromium } = require("playwright");
 const CATEGORY_URLS = [
   "https://shop.mango.com/us/en/c/women/dresses-and-jumpsuits/e6bb8705"
 ];
-
-const OUTPUT_FILE = path.join(__dirname, "data", "mango-products.json");
-const DEBUG_DIR = path.join(__dirname, "debug");
+const OUTPUT_FILE = path.join(__dirname, "../../data/mango-products.json");
+const DEBUG_DIR = path.join(__dirname, "../debug");
 
 function normalizePrice(text) {
   if (!text) return null;

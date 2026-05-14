@@ -8,7 +8,7 @@ const CATEGORY_URLS = [
   "https://www2.hm.com/en_us/women/products/pants.html"
 ];
 
-const OUTPUT_FILE = path.join(__dirname, "hm-products.json");
+const OUTPUT_FILE = path.join(__dirname, "../../data/hm-products.json");
 
 function normalizePrice(text) {
   if (!text) return null;

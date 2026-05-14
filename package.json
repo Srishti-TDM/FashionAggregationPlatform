@@ -7,7 +7,15 @@
     "start": "tsx src/index.ts",
     "dev": "tsx src/index.ts",
     "build": "tsc",
-    "test": "echo \"No tests yet\""
+    "test": "echo \"No tests yet\"",
+    "scrape:hm": "node scripts/scrapers/hm-scraper.js",
+    "scrape:zara": "node scripts/scrapers/zara-scraper.js",
+    "scrape:mango": "node scripts/scrapers/mango-scraper.js",
+    "import:hm": "node scripts/importers/import-hm-to-sqlite.js",
+    "import:zara": "node scripts/importers/import-zara-to-sqlite.js",
+    "import:mango": "node scripts/importers/import-mango-to-sqlite.js",
+    "check:db": "node scripts/debug/check-db.js",
+    "find:duplicates": "node scripts/ai/find-duplicates.js"
   },
   "keywords": [
     "scraper",
@@ -19,13 +27,19 @@
   "dependencies": {
     "apify-client": "^2.22.2",
     "axios": "^1.6.0",
+    "better-sqlite3": "^12.10.0",
     "cheerio": "^1.2.0",
     "dotenv": "^17.3.1",
+    "openai": "^6.37.0",
+    "playwright": "^1.60.0",
     "tsx": "^4.21.0"
   },
   "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
     "@types/node": "^20.0.0",
     "ts-node": "^10.9.0",
     "typescript": "^5.0.0"
   }
+
+  
 }

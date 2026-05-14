@@ -8,7 +8,7 @@ const CATEGORY_URLS = [
   "https://www.zara.com/us/en/woman-pants-l1335.html"
 ];
 
-const OUTPUT_FILE = path.join(__dirname, "zara-products.json");
+const OUTPUT_FILE = path.join(__dirname, "../../data/zara-products.json");
 
 function normalizePrice(text) {
   if (!text) return null;

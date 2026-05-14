@@ -2,8 +2,8 @@ const fs = require("fs");
 const path = require("path");
 const Database = require("better-sqlite3");
 
-const JSON_FILE = path.join(__dirname, "data", "mango-products.json");
-const DB_FILE = path.join(__dirname, "data", "products.db");
+const JSON_FILE = path.join(__dirname, "../../data/mango-products.json");
+const DB_FILE = path.join(__dirname, "../../data/products.db");
 
 function safeString(value) {
   if (value == null) return null;

@@ -4,11 +4,11 @@ const Database = require("better-sqlite3");
 
 console.log("RUNNING OLLAMA ATTRIBUTE-BASED VISUAL duplicate finder");
 
-const db = new Database(path.join(__dirname, "data", "products.db"));
+const db = new Database(path.join(__dirname, "../../data/products.db"));
 
 const OLLAMA_URL = "http://localhost:11434/api/generate";
 const OLLAMA_MODEL = "gemma3:4b";
-const CACHE_FILE = path.join(__dirname, "data", "ollama-attribute-cache.json");
+const CACHE_FILE = path.join(__dirname, "../../data/ollama-attribute-cache.json");
 
 const STOPWORDS = new Set([
   "dress", "dresses", "long", "short", "midi", "mini", "maxi",
